@@ -1,0 +1,8 @@
+[package]
+name = "wqx"
+version = "0.1.0"
+edition = "2024"
+description = "Workflow Query eXtended"
+repository = "https://github.com/dualys/wqx.git"
+license = "AGPL-3.0-or-later"
+[dependencies]
